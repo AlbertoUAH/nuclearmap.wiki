@@ -27,6 +27,9 @@ To build html file
 # Examples
 ## _script.bat_
 ![](https://github.com/AlbertoUAH/nuclearmap/blob/master/scriptbat1.PNG)
-
+**Map**:
+![](https://github.com/AlbertoUAH/nuclearmap/blob/master/html1.PNG)
 ## _script.bat -c USA_
 ![](https://github.com/AlbertoUAH/nuclearmap/blob/master/scriptbat2.PNG)
+**Map**:
+![](https://github.com/AlbertoUAH/nuclearmap/blob/master/html2.PNG)
