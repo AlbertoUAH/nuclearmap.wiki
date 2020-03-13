@@ -24,3 +24,7 @@ In case you want to plot coordinates filtered by country, this script select som
 ## __app.py__
 To build html file
 
+# Examples
+## _script.bat_
+![](https://github.com/AlbertoUAH/nuclearmap/blob/master/scriptbat1.PNG)
+
