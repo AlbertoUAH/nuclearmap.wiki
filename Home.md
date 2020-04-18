@@ -18,7 +18,7 @@ You have two options:
 ## _script.bat_
 contains some commands to connect Cassandra DB, get the coordinates and call python script for html build.
 ## _generalQuery.cql_
-In case you want to plot all coordinates, this script select all coordinates from the database table.
+In case you want to plot all coordinates, this script selects all coordinates from the database table.
 ## __countryFilteredQuery.cql__
 In case you want to plot coordinates filtered by country, this script select some coordinates filtered by country selected.
 ## __app.py__
